@@ -19,6 +19,10 @@ The cartridge can also be configured as a "read-only" cartridge with some reduci
 
 The current 3D printed enclosure design is provided as a Fusion 360 file. The two halves of the case are inteded to be held together either using a press fit or with clear packing tape. Not elegant, but it works.
 
+## v4.0 draft
+
+A revised board that aims to fix the errata below is in [`v4.0-draft/`](v4.0-draft/). It has not been built or tested yet.
+
 ## Where can I purchase one?
 
 *Note: PCBs are currently out of stock at the ZenSynth Tindie store and Reverb pending an updated design and PCB run. Existing PCBs can be purchased from Mono Tanz here: https://monotanz.de/product/diy-ensoniq-esq-1-sq-80-eeprom-cartridge/*
@@ -65,9 +69,13 @@ After assembly, you have to "initialize" the cartridge before using it. You can 
     Plug in the cartridge
     Press “STORAGE”
     Press the button under “CARTRIDGE”
-    Press the button for “INT TO CART A” or “INT TO CART B”
+    Press the button for “INT TO CART A”
     Press the button for “YES”
+    Repeat for “INT TO CART B”
 ```
+
+Do Cart A first: the synth ignores Cart B until Cart A has been written. If you are using an AT28C256, repeat these steps for each of the four switch positions.
+
 ## Errata
 
 ### Writes are unstable
